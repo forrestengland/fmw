@@ -1,0 +1,4846 @@
+tempo = 80;
+song = [ -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1 ];
+effects : 
+{
+  delaytime = 1.0;
+  delayfb = 0.0;
+};
+instrument0 : 
+{
+  tracklevel = 1.0;
+  layer0 : 
+  {
+    osclevel = 0.0;
+    samplelevel = 0.200000002980232;
+    samplepath = "./samples/saw.wav";
+    sampleloop = 1;
+    cutoff = 0.0;
+    resonance = 0.909090936183929;
+    filterlfo = 0.121212124824524;
+    lforate = 2.02020192146301;
+    filterenv = 0.454545468091965;
+  };
+};
+instrument1 : 
+{
+  tracklevel = 1.0;
+  layer0 : 
+  {
+    osclevel = 0.0;
+    samplelevel = 0.200000002980232;
+    samplepath = "./samples/tamb1.wav";
+    sampleloop = 0;
+    cutoff = 1.0;
+    resonance = 0.0;
+    filterlfo = 0.0;
+    lforate = 0.100000001490116;
+    filterenv = 0.0;
+  };
+};
+instrument2 : 
+{
+  tracklevel = 1.0;
+  layer0 : 
+  {
+    osclevel = 0.200000002980232;
+    samplelevel = 0.200000002980232;
+    samplepath = "";
+    sampleloop = 0;
+    cutoff = 1.0;
+    resonance = 0.0;
+    filterlfo = 0.0;
+    lforate = 0.100000001490116;
+    filterenv = 0.0;
+  };
+};
+instrument3 : 
+{
+  tracklevel = 1.0;
+  layer0 : 
+  {
+    osclevel = 0.200000002980232;
+    samplelevel = 0.200000002980232;
+    samplepath = "";
+    sampleloop = 0;
+    cutoff = 1.0;
+    resonance = 0.0;
+    filterlfo = 0.0;
+    lforate = 0.100000001490116;
+    filterenv = 0.0;
+  };
+};
+instrument4 : 
+{
+  tracklevel = 1.0;
+  layer0 : 
+  {
+    osclevel = 0.200000002980232;
+    samplelevel = 0.200000002980232;
+    samplepath = "";
+    sampleloop = 0;
+    cutoff = 1.0;
+    resonance = 0.0;
+    filterlfo = 0.0;
+    lforate = 0.100000001490116;
+    filterenv = 0.0;
+  };
+};
+instrument5 : 
+{
+  tracklevel = 1.0;
+  layer0 : 
+  {
+    osclevel = 0.200000002980232;
+    samplelevel = 0.200000002980232;
+    samplepath = "";
+    sampleloop = 0;
+    cutoff = 1.0;
+    resonance = 0.0;
+    filterlfo = 0.0;
+    lforate = 0.100000001490116;
+    filterenv = 0.0;
+  };
+};
+instrument6 : 
+{
+  tracklevel = 1.0;
+  layer0 : 
+  {
+    osclevel = 0.200000002980232;
+    samplelevel = 0.200000002980232;
+    samplepath = "";
+    sampleloop = 0;
+    cutoff = 1.0;
+    resonance = 0.0;
+    filterlfo = 0.0;
+    lforate = 0.100000001490116;
+    filterenv = 0.0;
+  };
+};
+instrument7 : 
+{
+  tracklevel = 1.0;
+  layer0 : 
+  {
+    osclevel = 0.200000002980232;
+    samplelevel = 0.200000002980232;
+    samplepath = "";
+    sampleloop = 0;
+    cutoff = 1.0;
+    resonance = 0.0;
+    filterlfo = 0.0;
+    lforate = 0.100000001490116;
+    filterenv = 0.0;
+  };
+};
+sequence0 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 15;
+    events : 
+    {
+      event0 : 
+      {
+        note = 28;
+        vel = 127;
+        beat = 0;
+        tick = 0;
+        endbeat = 0;
+        endtick = 6;
+      };
+      event1 : 
+      {
+        note = 28;
+        vel = 127;
+        beat = 0;
+        tick = 18;
+        endbeat = 0;
+        endtick = 24;
+      };
+      event2 : 
+      {
+        note = 28;
+        vel = 127;
+        beat = 1;
+        tick = 12;
+        endbeat = 1;
+        endtick = 18;
+      };
+      event3 : 
+      {
+        note = 27;
+        vel = 127;
+        beat = 2;
+        tick = 12;
+        endbeat = 2;
+        endtick = 18;
+      };
+      event4 : 
+      {
+        note = 28;
+        vel = 127;
+        beat = 3;
+        tick = 6;
+        endbeat = 3;
+        endtick = 12;
+      };
+      event5 : 
+      {
+        note = 26;
+        vel = 127;
+        beat = 4;
+        tick = 0;
+        endbeat = 4;
+        endtick = 6;
+      };
+      event6 : 
+      {
+        note = 24;
+        vel = 127;
+        beat = 4;
+        tick = 18;
+        endbeat = 4;
+        endtick = 24;
+      };
+      event7 : 
+      {
+        note = 26;
+        vel = 127;
+        beat = 5;
+        tick = 12;
+        endbeat = 5;
+        endtick = 18;
+      };
+      event8 : 
+      {
+        note = 28;
+        vel = 127;
+        beat = 6;
+        tick = 12;
+        endbeat = 6;
+        endtick = 18;
+      };
+      event9 : 
+      {
+        note = 28;
+        vel = 127;
+        beat = 7;
+        tick = 0;
+        endbeat = 7;
+        endtick = 6;
+      };
+      event10 : 
+      {
+        note = 24;
+        vel = 96;
+        beat = 5;
+        tick = 0;
+        endbeat = 5;
+        endtick = 6;
+      };
+      event11 : 
+      {
+        note = 28;
+        vel = 69;
+        beat = 7;
+        tick = 6;
+        endbeat = 7;
+        endtick = 12;
+      };
+      event12 : 
+      {
+        note = 26;
+        vel = 112;
+        beat = 0;
+        tick = 6;
+        endbeat = 0;
+        endtick = 12;
+      };
+      event13 : 
+      {
+        note = 26;
+        vel = 107;
+        beat = 1;
+        tick = 6;
+        endbeat = 1;
+        endtick = 12;
+      };
+      event14 : 
+      {
+        note = 28;
+        vel = 103;
+        beat = 2;
+        tick = 6;
+        endbeat = 2;
+        endtick = 12;
+      };
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 32;
+    events : 
+    {
+      event0 : 
+      {
+        note = 24;
+        vel = 127;
+        beat = 0;
+        tick = 0;
+        endbeat = 0;
+        endtick = 6;
+      };
+      event1 : 
+      {
+        note = 24;
+        vel = 98;
+        beat = 0;
+        tick = 6;
+        endbeat = 0;
+        endtick = 12;
+      };
+      event2 : 
+      {
+        note = 24;
+        vel = 87;
+        beat = 0;
+        tick = 12;
+        endbeat = 0;
+        endtick = 18;
+      };
+      event3 : 
+      {
+        note = 24;
+        vel = 82;
+        beat = 0;
+        tick = 18;
+        endbeat = 0;
+        endtick = 24;
+      };
+      event4 : 
+      {
+        note = 24;
+        vel = 127;
+        beat = 1;
+        tick = 0;
+        endbeat = 1;
+        endtick = 6;
+      };
+      event5 : 
+      {
+        note = 24;
+        vel = 96;
+        beat = 1;
+        tick = 6;
+        endbeat = 1;
+        endtick = 12;
+      };
+      event6 : 
+      {
+        note = 24;
+        vel = 92;
+        beat = 1;
+        tick = 12;
+        endbeat = 1;
+        endtick = 18;
+      };
+      event7 : 
+      {
+        note = 24;
+        vel = 93;
+        beat = 1;
+        tick = 18;
+        endbeat = 1;
+        endtick = 24;
+      };
+      event8 : 
+      {
+        note = 24;
+        vel = 127;
+        beat = 2;
+        tick = 0;
+        endbeat = 2;
+        endtick = 6;
+      };
+      event9 : 
+      {
+        note = 24;
+        vel = 83;
+        beat = 2;
+        tick = 6;
+        endbeat = 2;
+        endtick = 12;
+      };
+      event10 : 
+      {
+        note = 24;
+        vel = 107;
+        beat = 2;
+        tick = 12;
+        endbeat = 2;
+        endtick = 18;
+      };
+      event11 : 
+      {
+        note = 24;
+        vel = 105;
+        beat = 2;
+        tick = 18;
+        endbeat = 2;
+        endtick = 24;
+      };
+      event12 : 
+      {
+        note = 24;
+        vel = 127;
+        beat = 3;
+        tick = 0;
+        endbeat = 3;
+        endtick = 6;
+      };
+      event13 : 
+      {
+        note = 24;
+        vel = 103;
+        beat = 3;
+        tick = 6;
+        endbeat = 3;
+        endtick = 12;
+      };
+      event14 : 
+      {
+        note = 24;
+        vel = 96;
+        beat = 3;
+        tick = 12;
+        endbeat = 3;
+        endtick = 18;
+      };
+      event15 : 
+      {
+        note = 24;
+        vel = 86;
+        beat = 3;
+        tick = 18;
+        endbeat = 3;
+        endtick = 24;
+      };
+      event16 : 
+      {
+        note = 24;
+        vel = 127;
+        beat = 4;
+        tick = 0;
+        endbeat = 4;
+        endtick = 6;
+      };
+      event17 : 
+      {
+        note = 25;
+        vel = 91;
+        beat = 4;
+        tick = 6;
+        endbeat = 4;
+        endtick = 12;
+      };
+      event18 : 
+      {
+        note = 26;
+        vel = 90;
+        beat = 4;
+        tick = 12;
+        endbeat = 4;
+        endtick = 18;
+      };
+      event19 : 
+      {
+        note = 27;
+        vel = 89;
+        beat = 4;
+        tick = 18;
+        endbeat = 4;
+        endtick = 24;
+      };
+      event20 : 
+      {
+        note = 28;
+        vel = 127;
+        beat = 5;
+        tick = 0;
+        endbeat = 5;
+        endtick = 6;
+      };
+      event21 : 
+      {
+        note = 29;
+        vel = 109;
+        beat = 5;
+        tick = 6;
+        endbeat = 5;
+        endtick = 12;
+      };
+      event22 : 
+      {
+        note = 28;
+        vel = 109;
+        beat = 5;
+        tick = 12;
+        endbeat = 5;
+        endtick = 18;
+      };
+      event23 : 
+      {
+        note = 27;
+        vel = 106;
+        beat = 5;
+        tick = 18;
+        endbeat = 5;
+        endtick = 24;
+      };
+      event24 : 
+      {
+        note = 26;
+        vel = 127;
+        beat = 6;
+        tick = 0;
+        endbeat = 6;
+        endtick = 6;
+      };
+      event25 : 
+      {
+        note = 25;
+        vel = 91;
+        beat = 6;
+        tick = 6;
+        endbeat = 6;
+        endtick = 12;
+      };
+      event26 : 
+      {
+        note = 24;
+        vel = 85;
+        beat = 6;
+        tick = 12;
+        endbeat = 6;
+        endtick = 18;
+      };
+      event27 : 
+      {
+        note = 23;
+        vel = 95;
+        beat = 6;
+        tick = 18;
+        endbeat = 6;
+        endtick = 24;
+      };
+      event28 : 
+      {
+        note = 24;
+        vel = 127;
+        beat = 7;
+        tick = 0;
+        endbeat = 7;
+        endtick = 6;
+      };
+      event29 : 
+      {
+        note = 24;
+        vel = 102;
+        beat = 7;
+        tick = 6;
+        endbeat = 7;
+        endtick = 12;
+      };
+      event30 : 
+      {
+        note = 24;
+        vel = 73;
+        beat = 7;
+        tick = 12;
+        endbeat = 7;
+        endtick = 18;
+      };
+      event31 : 
+      {
+        note = 24;
+        vel = 73;
+        beat = 7;
+        tick = 18;
+        endbeat = 7;
+        endtick = 24;
+      };
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence1 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence2 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence3 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence4 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence5 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence6 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence7 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence8 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence9 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence10 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence11 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence12 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence13 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence14 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence15 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence16 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence17 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence18 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence19 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence20 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence21 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence22 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence23 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence24 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence25 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence26 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence27 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence28 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence29 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence30 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence31 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence32 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence33 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence34 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence35 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence36 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence37 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence38 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence39 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence40 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence41 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence42 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence43 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence44 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence45 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence46 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence47 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence48 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence49 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence50 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence51 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence52 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence53 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence54 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence55 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence56 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence57 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence58 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence59 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence60 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence61 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence62 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
+sequence63 : 
+{
+  track0 : 
+  {
+    instrument = 0;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track1 : 
+  {
+    instrument = 1;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track2 : 
+  {
+    instrument = 2;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track3 : 
+  {
+    instrument = 3;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track4 : 
+  {
+    instrument = 4;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track5 : 
+  {
+    instrument = 5;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track6 : 
+  {
+    instrument = 6;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+  track7 : 
+  {
+    instrument = 7;
+    eventcount = 0;
+    events : 
+    {
+    };
+  };
+};
